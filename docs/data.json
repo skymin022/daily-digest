@@ -1,317 +1,317 @@
 [
   {
-    "id": "https://lobste.rs/s/rybx0k",
-    "title": "So You Want to Build a Mainstream Formally Verifiable Language",
-    "link": "https://danilafe.com/blog/verifiable_language/",
-    "source": "Lobsters",
-    "ts": 1795933264
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50685334",
-    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-    "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
-    "source": "Hacker News: Front Page",
-    "ts": 1795931008
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50685303",
-    "title": "Schneier: Recent outages have economic causes",
-    "link": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-    "source": "Hacker News: Front Page",
-    "ts": 1795930506
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38048",
-    "title": "Kmart 쇼핑객 여러분, 매장 방송으로 흘러나오던 음악",
-    "link": "https://news.hada.io/topic?id=38048&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38111",
+    "title": "NVIDIA, 4분기 게이밍 GPU 공급 20~30% 추가 감축설",
+    "link": "https://news.hada.io/topic?id=38111&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795930346
+    "ts": 1796020372
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50685172",
-    "title": "An Update from Lapham's Quarterly",
-    "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+    "id": "https://news.hada.io/topic?id=38110",
+    "title": "Show GN: cq - 연구실 GPU 여러 대를 Claude 대화 하나로 돌리는 실험 도구",
+    "link": "https://news.hada.io/topic?id=38110&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796019585
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38109",
+    "title": "리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?",
+    "link": "https://news.hada.io/topic?id=38109&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796016711
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38108",
+    "title": "Show GN: Torsher - Docker 컨테이너 하나로 운영하는 TV 중심 셀프호스팅 미디어 센터",
+    "link": "https://news.hada.io/topic?id=38108&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796014917
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38107",
+    "title": "Show GN: Meshive - 에이전트로 GPU를 통한 ComfyUI, Task를 돌리는 GPU 클라우드",
+    "link": "https://news.hada.io/topic?id=38107&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796013990
+  },
+  {
+    "id": "https://lobste.rs/s/uw0ysw",
+    "title": "Re-Skilling rather than De-Skilling",
+    "link": "https://www.youtube.com/watch?v=MuJ4iDO9v7w",
+    "source": "Lobsters",
+    "ts": 1796013890
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38106",
+    "title": "ICE, 이민자 체포 위한 Flock 카메라 사용 급증",
+    "link": "https://news.hada.io/topic?id=38106&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796013096
+  },
+  {
+    "id": "https://lobste.rs/s/6ymvpf",
+    "title": "Refurb weekend: Silicon Graphics Fuel ... times two",
+    "link": "http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html",
+    "source": "Lobsters",
+    "ts": 1796012827
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50695689",
+    "title": "Emulator for Symbolics XL-1200 Lisp machine",
+    "link": "https://unya.github.io/xl1200-emu/",
     "source": "Hacker News: Front Page",
-    "ts": 1795928936
+    "ts": 1796012235
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50685105",
-    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
-    "link": "https://github.com/petabyt/clanker-rkqemu",
+    "id": "https://news.ycombinator.com/item?id=50695539",
+    "title": "Sudoku's Hidden Rule",
+    "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
     "source": "Hacker News: Front Page",
-    "ts": 1795927941
+    "ts": 1796010588
   },
   {
-    "id": "https://news.hada.io/topic?id=38046",
-    "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
-    "link": "https://news.hada.io/topic?id=38046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795926926
-  },
-  {
-    "id": "https://lobste.rs/s/h1pcxa",
-    "title": "How I came to write THAT paper with Leslie Lamport",
-    "link": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+    "id": "https://lobste.rs/s/thxyni",
+    "title": "“This message has been on the screen for almost two hours now.”",
+    "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
     "source": "Lobsters",
-    "ts": 1795926561
+    "ts": 1796009925
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50684905",
-    "title": "Show HN: Interactive model benchmarks from routing real development work",
-    "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+    "id": "https://news.hada.io/topic?id=38104",
+    "title": "양자내성 암호화 도입 현황",
+    "link": "https://news.hada.io/topic?id=38104&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796009476
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38103",
+    "title": "Show GN: AI 구독료 계산기 – 겹치는 AI 구독과 한 달에 줄일 수 있는 돈 (가입·저장 없음)",
+    "link": "https://news.hada.io/topic?id=38103&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796008505
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38101",
+    "title": "Claude와 내가 왜소행성 후보를 발견했다",
+    "link": "https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796005918
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50694650",
+    "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+    "link": "https://www.umr.io/blog/charlie-munger-harvard-speech",
     "source": "Hacker News: Front Page",
-    "ts": 1795925259
+    "ts": 1796002811
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50684792",
-    "title": "Hacker Laws",
-    "link": "https://github.com/dwmkerr/hacker-laws",
+    "id": "https://news.hada.io/topic?id=38099",
+    "title": "과소평가된 감사할 이유들 VI",
+    "link": "https://news.hada.io/topic?id=38099&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796002398
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50694426",
+    "title": "Looped Models are Fast Multi-Token Predictors",
+    "link": "https://arxiv.org/abs/2611.33896",
     "source": "Hacker News: Front Page",
-    "ts": 1795923733
+    "ts": 1796000927
   },
   {
-    "id": "https://news.hada.io/topic?id=38044",
-    "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
-    "link": "https://news.hada.io/topic?id=38044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795923206
-  },
-  {
-    "id": "https://lobste.rs/s/eri4yk",
-    "title": "BugStage - Git web server and discussions board for single-maintainers",
-    "link": "https://bugstage.dev",
-    "source": "Lobsters",
-    "ts": 1795921200
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50684400",
-    "title": "Attention Kmart shoppers – music played over the store PA",
-    "link": "https://www.attentionshoppers.net/",
+    "id": "https://news.ycombinator.com/item?id=50694304",
+    "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+    "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
     "source": "Hacker News: Front Page",
-    "ts": 1795919063
+    "ts": 1796000007
   },
   {
-    "id": "https://news.hada.io/topic?id=38039",
-    "title": "PocketBase가 GitHub를 떠남",
-    "link": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38094",
+    "title": "집 안 먼지 속 미세플라스틱",
+    "link": "https://news.hada.io/topic?id=38094&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795915897
+    "ts": 1795999078
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50683972",
-    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-    "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "id": "https://news.hada.io/topic?id=38093",
+    "title": "Google 계정이 차단됐나요?",
+    "link": "https://news.hada.io/topic?id=38093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1795998898
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38092",
+    "title": "AI가 바꾸는 일터에서 살아남기",
+    "link": "https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1795998661
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38091",
+    "title": "Hyper Elements - React 컴포넌트로 이메일, 웹페이지, PDF, 이미지를 만드는 라이브러리",
+    "link": "https://news.hada.io/topic?id=38091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1795998602
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38090",
+    "title": "AI보다 잘하는 일이 하나는 있어야 한다",
+    "link": "https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1795998002
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50693701",
+    "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+    "link": "https://health.clevelandclinic.org/ozempic-babies",
     "source": "Hacker News: Front Page",
-    "ts": 1795914872
+    "ts": 1795995762
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50683945",
-    "title": "Cryptography Incident Review Group",
-    "link": "https://cirg.org/",
+    "id": "https://news.ycombinator.com/item?id=50693649",
+    "title": "Claude and I found a dwarf planet candidate",
+    "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
     "source": "Hacker News: Front Page",
-    "ts": 1795914645
+    "ts": 1795995577
   },
   {
-    "id": "https://lobste.rs/s/jmjpzz",
-    "title": "Verified Garbage: An experimental formally verified cryptography library",
-    "link": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+    "id": "https://lobste.rs/s/6eokxr",
+    "title": "Gram 3.6.1 released",
+    "link": "https://gram-editor.com/posts/release-3.6.1/",
     "source": "Lobsters",
-    "ts": 1795912894
+    "ts": 1795995570
   },
   {
-    "id": "https://news.hada.io/topic?id=38035",
-    "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
-    "link": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795912802
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38033",
-    "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
-    "link": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795912202
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50683565",
-    "title": "Lua as a Query Language",
-    "link": "https://remy.wang/blog/lua-ql.html",
+    "id": "https://news.ycombinator.com/item?id=50693631",
+    "title": "Porting Old Llamasoft Games to iOS",
+    "link": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
     "source": "Hacker News: Front Page",
-    "ts": 1795910946
+    "ts": 1795995469
   },
   {
-    "id": "https://news.hada.io/topic?id=38031",
-    "title": "내 게임을 C3로 다시 작성했다",
-    "link": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795910920
+    "id": "https://lobste.rs/s/uxrpca",
+    "title": "A `fork(2)` in the road",
+    "link": "https://brandur.org/fragments/fork-in-the-road",
+    "source": "Lobsters",
+    "ts": 1795995447
   },
   {
-    "id": "https://news.hada.io/topic?id=38030",
-    "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
-    "link": "https://news.hada.io/topic?id=38030&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795910739
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38029",
-    "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
-    "link": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795910642
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38027",
-    "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
-    "link": "https://news.hada.io/topic?id=38027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795909001
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38026",
-    "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
-    "link": "https://news.hada.io/topic?id=38026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795908820
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38025",
-    "title": "Tiny Hat: 레트로 게임 개발을 위한 새로운 Linux 배포판",
-    "link": "https://news.hada.io/topic?id=38025&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795906862
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38024",
-    "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
-    "link": "https://news.hada.io/topic?id=38024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795905657
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50682897",
-    "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
-    "link": "https://github.com/Zabaca/peat",
+    "id": "https://news.ycombinator.com/item?id=50693623",
+    "title": "Cyanobacterium can adapt to simulated Martian conditions",
+    "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
     "source": "Hacker News: Front Page",
-    "ts": 1795905560
+    "ts": 1795995414
   },
   {
-    "id": "https://news.hada.io/topic?id=38023",
-    "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
-    "link": "https://news.hada.io/topic?id=38023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795905477
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50682659",
-    "title": "PocketBase has moved off GitHub",
-    "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "id": "https://news.ycombinator.com/item?id=50693617",
+    "title": "Self-hosted software development factory",
+    "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
     "source": "Hacker News: Front Page",
-    "ts": 1795903935
+    "ts": 1795995379
   },
   {
-    "id": "https://lobste.rs/s/xkvuyy",
-    "title": "Knuth: Moratorium on Bug Reports",
-    "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "source": "Lobsters",
-    "ts": 1795902908
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50682381",
-    "title": "The importance of understanding what the fuck is going on",
-    "link": "https://blog.jsbarretto.com/post/understanding",
+    "id": "https://news.ycombinator.com/item?id=50693569",
+    "title": "Post-quantum encryption adoption",
+    "link": "https://radar.cloudflare.com/post-quantum",
     "source": "Hacker News: Front Page",
-    "ts": 1795902096
+    "ts": 1795995108
   },
   {
-    "id": "https://news.hada.io/topic?id=38022",
-    "title": "AI 개발 경쟁은 불가피하지 않다",
-    "link": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1795901584
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50682132",
-    "title": "Show HN: Archive95, an independent archive of the early web",
-    "link": "https://archive95.net/",
+    "id": "https://news.ycombinator.com/item?id=50693315",
+    "title": "Banned from Google?",
+    "link": "https://bannedfromgoogle.com/",
     "source": "Hacker News: Front Page",
-    "ts": 1795900671
+    "ts": 1795993347
   },
   {
-    "id": "https://lobste.rs/s/vx6ovd",
-    "title": "Native regions: a borrow-checked sublanguage inside Clojure",
-    "link": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+    "id": "https://lobste.rs/s/refvpj",
+    "title": "I ported my Vulkan game engine to macOS in one day",
+    "link": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
     "source": "Lobsters",
-    "ts": 1795899035
+    "ts": 1795991811
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50681878",
-    "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-    "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+    "id": "https://lobste.rs/s/foohpo",
+    "title": "Why I can't sell you a €1 email inbox",
+    "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "source": "Lobsters",
+    "ts": 1795983492
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50691466",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
     "source": "Hacker News: Front Page",
-    "ts": 1795898858
+    "ts": 1795982042
   },
   {
-    "id": "https://lobste.rs/s/r2bzy3",
-    "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
-    "link": "https://yawn.net/blog/mte-for-mastodon/",
+    "id": "https://lobste.rs/s/ofk8po",
+    "title": "If you want failover to work, use it often",
+    "link": "https://bencane.com/posts/2026-11-25-failover-often/",
     "source": "Lobsters",
-    "ts": 1795895827
+    "ts": 1795978541
   },
   {
-    "id": "https://lobste.rs/s/lxwds4",
-    "title": "Rotating bios in Matrix",
-    "link": "https://nexy.blog/2026/11/13/which-bio/",
+    "id": "https://lobste.rs/s/jdzzdn",
+    "title": "A decades-old bug in Knuth's long division",
+    "link": "https://kolja.rs/algorithm-d/",
     "source": "Lobsters",
-    "ts": 1795891982
+    "ts": 1795978135
   },
   {
-    "id": "https://lobste.rs/s/vvfww6",
-    "title": "Subset Park: Shorthands",
-    "link": "https://blog.zdsmith.com/series/shorthands.html",
-    "source": "Lobsters",
-    "ts": 1795888599
+    "id": "https://news.ycombinator.com/item?id=50690685",
+    "title": "Why I can't sell you a €1 email inbox",
+    "link": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+    "source": "Hacker News: Front Page",
+    "ts": 1795977302
   },
   {
-    "id": "https://lobste.rs/s/tz1uyv",
-    "title": "Spotify September Outage: What we learnt",
-    "link": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
-    "source": "Lobsters",
-    "ts": 1795881629
+    "id": "https://news.ycombinator.com/item?id=50690404",
+    "title": "Underrated reasons to be thankful VI",
+    "link": "https://dynomight.net/thanks-6/",
+    "source": "Hacker News: Front Page",
+    "ts": 1795975427
   },
   {
-    "id": "https://lobste.rs/s/3dinjq",
-    "title": "Atari Homebrew Awards Cancelled",
-    "link": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+    "id": "https://lobste.rs/s/jjotej",
+    "title": "Post-quantum cryptography is breaking government censors",
+    "link": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
     "source": "Lobsters",
-    "ts": 1795881053
+    "ts": 1795972353
   },
   {
-    "id": "https://lobste.rs/s/obmxh1",
-    "title": "Classic Shift Ciphers with lens and finite-typelits",
-    "link": "https://jackkelly.name/blog/archives/2026/11/26/classic_shift_ciphers_with_lens_and_finite-typelits/index.html",
+    "id": "https://lobste.rs/s/i4igjb",
+    "title": "Would you reconsider your Tufte CSS sidenotes?",
+    "link": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
     "source": "Lobsters",
-    "ts": 1795877712
+    "ts": 1795970343
   },
   {
-    "id": "https://lobste.rs/s/brcqm7",
-    "title": "Optimistic Update vs. Immediate Intent",
-    "link": "https://romshark.github.io/ux-immediate-intent/",
+    "id": "https://lobste.rs/s/2u2dbq",
+    "title": "An exhaustive review of design tool hover areas",
+    "link": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
     "source": "Lobsters",
-    "ts": 1795875295
+    "ts": 1795969000
   },
   {
-    "id": "https://lobste.rs/s/rfgkyl",
-    "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
-    "link": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+    "id": "https://lobste.rs/s/xth3j8",
+    "title": "Everyone Here Is a Person",
+    "link": "https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/",
     "source": "Lobsters",
-    "ts": 1795870730
+    "ts": 1795965750
   },
   {
-    "id": "https://lobste.rs/s/8djplv",
-    "title": "So, I rewrote my game in C3",
-    "link": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+    "id": "https://lobste.rs/s/rrfyeb",
+    "title": "Go proposal tracker",
+    "link": "https://antonz.org/go-proposals/",
     "source": "Lobsters",
-    "ts": 1795857587
+    "ts": 1795957926
+  },
+  {
+    "id": "https://lobste.rs/s/abzfxx",
+    "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+    "link": "https://leanpub.com/quantum-computing-for-software-engineers",
+    "source": "Lobsters",
+    "ts": 1795957230
   }
 ]
