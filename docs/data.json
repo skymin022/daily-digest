@@ -1,296 +1,296 @@
 [
   {
-    "id": "https://news.hada.io/topic?id=38406",
-    "title": "Show GN: Lyrimuse - 지금 듣는 노래 가사를 메뉴바·노치·화면 위에 띄워 주는 맥 앱",
-    "link": "https://news.hada.io/topic?id=38406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796451101
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50770684",
-    "title": "Pipedream Cybersecurity Incident",
-    "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-    "source": "Hacker News: Front Page",
-    "ts": 1796449422
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38405",
-    "title": "P-256, ED25519, Curve25519를 사용하는 SSH 및 PGP 키를 찾아 교체하는 방법",
-    "link": "https://news.hada.io/topic?id=38405&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796448753
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50770393",
-    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-    "link": "https://bspicesim.com/",
-    "source": "Hacker News: Front Page",
-    "ts": 1796446369
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38403",
-    "title": "Show GN: ByteUnpack - macOS용 오프라인 JSON 포맷·텍스트 비교 도구",
-    "link": "https://news.hada.io/topic?id=38403&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796445845
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50770294",
-    "title": "What broke when I enabled PQC for Git and SSH",
-    "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-    "source": "Hacker News: Front Page",
-    "ts": 1796445293
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38402",
-    "title": "GitHub SSH의 포스트 양자 암호 대응",
-    "link": "https://news.hada.io/topic?id=38402&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796443291
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38401",
-    "title": "내 OpenAI Dot이 요청하지도 않은 발견을 했다",
-    "link": "https://news.hada.io/topic?id=38401&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796441561
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50769564",
-    "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
-    "link": "https://www.triplebit.org/blog/pqc-2026-caddy/",
-    "source": "Hacker News: Front Page",
-    "ts": 1796438001
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38400",
-    "title": "Thunderbird의 다음 장: 운영 법인을 Thunderbird Technologies Corporation으로 개명",
-    "link": "https://news.hada.io/topic?id=38400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796437989
-  },
-  {
-    "id": "https://lobste.rs/s/1xfdnt",
-    "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
-    "link": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+    "id": "https://lobste.rs/s/m5f4ly",
+    "title": "Embedded Rust from Scratch",
+    "link": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
     "source": "Lobsters",
-    "ts": 1796437655
+    "ts": 1796539950
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50769342",
-    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-    "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "id": "https://lobste.rs/s/lzzjns",
+    "title": "Aseprite Model Maker 3D",
+    "link": "https://puszke.itch.io/asepritemodelmaker",
+    "source": "Lobsters",
+    "ts": 1796537619
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50781297",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
     "source": "Hacker News: Front Page",
-    "ts": 1796435773
+    "ts": 1796535438
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50769304",
-    "title": "Tinybrowser: A browser running directly in the browser",
-    "link": "https://tinybrowser.ericc.ch/",
-    "source": "Hacker News: Front Page",
-    "ts": 1796435321
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38399",
-    "title": "secp256k1(Bitcoin의 타원곡선)을 펜 플로터로 그려봤다",
-    "link": "https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38448",
+    "title": "에이전트 메모리에 대한 쓰라린 교훈",
+    "link": "https://news.hada.io/topic?id=38448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796434311
+    "ts": 1796535295
   },
   {
-    "id": "https://news.hada.io/topic?id=38398",
-    "title": "Show GN: aeon-crypto - Claude의 구조화 격자 공격까지 막는 양자내성 2-adic 암호 스위트 (Rust)",
-    "link": "https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.ycombinator.com/item?id=50781274",
+    "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+    "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+    "source": "Hacker News: Front Page",
+    "ts": 1796535176
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50781207",
+    "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+    "link": "https://github.com/csa7mdm/a2a-gateway",
+    "source": "Hacker News: Front Page",
+    "ts": 1796534220
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50781172",
+    "title": "Pioneer Head Unit Animations",
+    "link": "https://github.com/youxufkhan/carozerra",
+    "source": "Hacker News: Front Page",
+    "ts": 1796533723
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50781026",
+    "title": "New York court bars Kalshi from offering sports bets to users under 21",
+    "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+    "source": "Hacker News: Front Page",
+    "ts": 1796531919
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38447",
+    "title": "미 의회, 다음 주 국방 법안 표결로 암호화 메시징을 위험에 빠뜨릴 수 있음",
+    "link": "https://news.hada.io/topic?id=38447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796432662
+    "ts": 1796531536
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50769052",
-    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-    "link": "https://andonlabs.com/evals/mmm-bench",
+    "id": "https://news.ycombinator.com/item?id=50780836",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
     "source": "Hacker News: Front Page",
-    "ts": 1796432570
+    "ts": 1796529836
   },
   {
-    "id": "https://news.hada.io/topic?id=38396",
-    "title": "신뢰할 만한 소식통에게 ECC P-256이 깨졌다는 소식을 들었다",
-    "link": "https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.ycombinator.com/item?id=50780803",
+    "title": "Time to Replace the Managers with AI?",
+    "link": "https://openexecutive.ai",
+    "source": "Hacker News: Front Page",
+    "ts": 1796529508
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38444",
+    "title": "Owls in Towels - 수건에 감싼 올빼미 사진 모음",
+    "link": "https://news.hada.io/topic?id=38444&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796430770
+    "ts": 1796527853
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50768834",
-    "title": "My OpenAI Dot made a discovery without me asking",
-    "link": "https://echo.ls/dots-cwc/",
+    "id": "https://news.ycombinator.com/item?id=50780464",
+    "title": "Practical Quantum Safe Bitcoin",
+    "link": "https://github.com/EspressoSystems/PQSB",
     "source": "Hacker News: Front Page",
-    "ts": 1796430762
+    "ts": 1796526079
   },
   {
-    "id": "https://news.hada.io/topic?id=38395",
-    "title": "libkrun - 프로그램에 microVM 기반 프로세스 격리를 추가하는 라이브러리",
-    "link": "https://news.hada.io/topic?id=38395&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38443",
+    "title": "OpenBridge, 산업용 UI를 위한 현대적 표준",
+    "link": "https://news.hada.io/topic?id=38443&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796430602
+    "ts": 1796524288
   },
   {
-    "id": "https://news.hada.io/topic?id=38394",
-    "title": "트럭 사고로 희귀 도서 훼손, 오클랜드 남성의 미래가 뒤바뀜",
-    "link": "https://news.hada.io/topic?id=38394&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.ycombinator.com/item?id=50780294",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "source": "Hacker News: Front Page",
+    "ts": 1796524200
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50780204",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "source": "Hacker News: Front Page",
+    "ts": 1796523252
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50780145",
+    "title": "Open Music Theory",
+    "link": "https://viva.pressbooks.pub/openmusictheory/",
+    "source": "Hacker News: Front Page",
+    "ts": 1796522592
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38442",
+    "title": "P-256은 아마도 안전하지 않을 것이다",
+    "link": "https://news.hada.io/topic?id=38442&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796427132
+    "ts": 1796520811
   },
   {
-    "id": "https://lobste.rs/s/cujf0y",
-    "title": "ZX Spectrum Next: why the Speccy still has a future",
-    "link": "https://www.spritefountain.com/zx-spectrum-next/",
-    "source": "Lobsters",
-    "ts": 1796426299
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38393",
-    "title": "Mistral Crash Dynamics, 일명 Crashtral - 차량 정면충돌을 예측하는 물리 파운데이션 모델",
-    "link": "https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38441",
+    "title": "기업을 위한 코딩 에이전트 보안 가이드",
+    "link": "https://news.hada.io/topic?id=38441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796424609
+    "ts": 1796519402
   },
   {
-    "id": "https://news.hada.io/topic?id=38392",
-    "title": "나는 개발자인가, 그저 구글 검색을 잘하는 사람인가? (2013)",
-    "link": "https://news.hada.io/topic?id=38392&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38440",
+    "title": "왜 모든 것이 Rust로 옮겨가고 있을까?",
+    "link": "https://news.hada.io/topic?id=38440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796424429
+    "ts": 1796518202
   },
   {
-    "id": "https://news.hada.io/topic?id=38391",
-    "title": "FLUX 3.1 Image - 3초 이미지 생성과 정밀 편집을 지원하는 모델",
-    "link": "https://news.hada.io/topic?id=38391&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38438",
+    "title": "RSS는 여전히 잘 작동한다",
+    "link": "https://news.hada.io/topic?id=38438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796424249
+    "ts": 1796517849
   },
   {
-    "id": "https://news.hada.io/topic?id=38390",
-    "title": "Show HN: Weavon, 9.3MB Rust 바이너리로 Pandoc 99.93% 호환, 15~50배 빠르고 TeX 없이 PDF 생성",
-    "link": "https://news.hada.io/topic?id=38390&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.ycombinator.com/item?id=50779630",
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "link": "https://github.com/ActionRetro/nugget-linux",
+    "source": "Hacker News: Front Page",
+    "ts": 1796517465
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38437",
+    "title": "1timeio - 비밀번호와 파일을 일회용 링크로 공유하는 오픈소스 도구",
+    "link": "https://news.hada.io/topic?id=38437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796424069
+    "ts": 1796517002
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50767789",
-    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-    "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "id": "https://news.ycombinator.com/item?id=50779419",
+    "title": "The bitter lesson for agent memory",
+    "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
     "source": "Hacker News: Front Page",
-    "ts": 1796423331
+    "ts": 1796515588
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50767519",
-    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-    "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "id": "https://news.ycombinator.com/item?id=50779417",
+    "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+    "link": "https://ghollbeck.github.io/claude-coke-blog/",
     "source": "Hacker News: Front Page",
-    "ts": 1796421684
+    "ts": 1796515587
   },
   {
-    "id": "https://lobste.rs/s/uir4sf",
-    "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",
-    "link": "https://polyproto.org/blog/2026/12/04/pqc-situation",
-    "source": "Lobsters",
-    "ts": 1796421110
+    "id": "https://news.hada.io/topic?id=38436",
+    "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+    "link": "https://news.hada.io/topic?id=38436&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796513625
   },
   {
-    "id": "https://lobste.rs/s/m0ralg",
-    "title": "Package Conflict Management and Build System Documentation",
-    "link": "https://ziglang.org/devlog/2026/#2026-12-04",
-    "source": "Lobsters",
-    "ts": 1796421051
-  },
-  {
-    "id": "https://lobste.rs/s/3uef4o",
-    "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
-    "link": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
-    "source": "Lobsters",
-    "ts": 1796419804
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50767100",
-    "title": "I just heard from a reliable source that ECC P-256 was broken",
-    "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "id": "https://news.ycombinator.com/item?id=50778976",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "link": "https://oleksgorpynich.com/blog/claude-drone",
     "source": "Hacker News: Front Page",
-    "ts": 1796419529
+    "ts": 1796512383
   },
   {
-    "id": "https://lobste.rs/s/ynzpcm",
-    "title": "luaj, an implementation of Lua for JVM/J2ME",
-    "link": "http://luaj.org/luaj/3.0/README.html",
+    "id": "https://lobste.rs/s/q13ncs",
+    "title": "Why we fail to build software",
+    "link": "https://www.youtube.com/watch?v=vwCx2FraWYg",
     "source": "Lobsters",
-    "ts": 1796418491
+    "ts": 1796510512
   },
   {
-    "id": "https://lobste.rs/s/xibh7v",
-    "title": "Post-Quantum GitHub SSH",
-    "link": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+    "id": "https://news.hada.io/topic?id=38435",
+    "title": "ESLint를 Rust로 다시 작성하지 않는 이유는?",
+    "link": "https://news.hada.io/topic?id=38435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796509952
+  },
+  {
+    "id": "https://lobste.rs/s/z7o2fl",
+    "title": "NixOS deployment tool Colmena 0.6.0 released",
+    "link": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
     "source": "Lobsters",
-    "ts": 1796416440
+    "ts": 1796507691
   },
   {
-    "id": "https://lobste.rs/s/emsxni",
-    "title": "Towards Proof of Authorship",
-    "link": "https://evancz.dev/towards-proof-of-authorship",
+    "id": "https://lobste.rs/s/iczq80",
+    "title": "Minisign 2 is here",
+    "link": "https://00f.net/2026/12/04/minisign2/",
     "source": "Lobsters",
-    "ts": 1796416051
+    "ts": 1796507357
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50765700",
-    "title": "Measuring model capabilities for pacing the frontier",
-    "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-    "source": "Hacker News: Front Page",
-    "ts": 1796412755
+    "id": "https://news.hada.io/topic?id=38434",
+    "title": "애니메이션 고양이가 비밀번호를 생성해 주는 웹사이트",
+    "link": "https://news.hada.io/topic?id=38434&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796506283
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50765213",
-    "title": "Rust (game) is being rewritten in C#",
-    "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
-    "source": "Hacker News: Front Page",
-    "ts": 1796410666
+    "id": "https://news.hada.io/topic?id=38433",
+    "title": "Mistral Vibe: 대규모 코드베이스를 위한 코딩 에이전트",
+    "link": "https://news.hada.io/topic?id=38433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796502775
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50764816",
-    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
-    "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
-    "source": "Hacker News: Front Page",
-    "ts": 1796408888
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50764602",
-    "title": "Our next chapter: Thunderbird Technologies Corporation",
-    "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-    "source": "Hacker News: Front Page",
-    "ts": 1796407971
-  },
-  {
-    "id": "https://lobste.rs/s/nbq8tf",
-    "title": "The future of Lume",
-    "link": "https://lume.land/blog/posts/lume-4/",
+    "id": "https://lobste.rs/s/oxoqmc",
+    "title": "addEventListener discards duplicates",
+    "link": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
     "source": "Lobsters",
-    "ts": 1796407506
+    "ts": 1796501676
   },
   {
-    "id": "https://lobste.rs/s/kr9sku",
-    "title": "An OS with no threads - The Actor Model",
-    "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
-    "source": "Lobsters",
-    "ts": 1796386416
+    "id": "https://news.hada.io/topic?id=38431",
+    "title": "중고로 산 5G 라우터에 내 이름을 딴 Tailscale 백도어가 들어 있었음",
+    "link": "https://news.hada.io/topic?id=38431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796499610
   },
   {
-    "id": "https://lobste.rs/s/wqttkg",
-    "title": "Odin Just Broke Its ABI (On Purpose)",
-    "link": "https://youtu.be/OC0j7A2hn3A",
-    "source": "Lobsters",
-    "ts": 1796376264
+    "id": "https://news.hada.io/topic?id=38430",
+    "title": "최근 암호학 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+    "link": "https://news.hada.io/topic?id=38430&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796499430
   },
   {
-    "id": "https://lobste.rs/s/igmf3e",
-    "title": "What are you doing this weekend?",
-    "link": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
+    "id": "https://lobste.rs/s/kywhgy",
+    "title": "Metronomes in JavaScript (2019)",
+    "link": "https://meowni.ca/posts/metronomes/",
     "source": "Lobsters",
-    "ts": 1796375728
+    "ts": 1796493049
+  },
+  {
+    "id": "https://lobste.rs/s/0ltzfu",
+    "title": "Capitulation Address: Realise Software for Social Need",
+    "link": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
+    "source": "Lobsters",
+    "ts": 1796490550
+  },
+  {
+    "id": "https://lobste.rs/s/wqbkt0",
+    "title": "Steam, WebKit and the Road to Mac OS 9",
+    "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+    "source": "Lobsters",
+    "ts": 1796486108
+  },
+  {
+    "id": "https://lobste.rs/s/zr7ndo",
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+    "source": "Lobsters",
+    "ts": 1796479192
+  },
+  {
+    "id": "https://lobste.rs/s/9brqxl",
+    "title": "Software purpose built for Nix",
+    "link": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+    "source": "Lobsters",
+    "ts": 1796457475
+  },
+  {
+    "id": "https://lobste.rs/s/xeds0u",
+    "title": "Snapshot tests in Gleam: smarter testing, less work",
+    "link": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+    "source": "Lobsters",
+    "ts": 1796455233
   }
 ]
