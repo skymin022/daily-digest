@@ -1,317 +1,317 @@
 [
   {
-    "id": "https://lobste.rs/s/l9iu1f",
-    "title": "What is your personal infosec setup?",
-    "link": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+    "id": "https://lobste.rs/s/dybvkn",
+    "title": "libexpat and Sorona.xyz are not on the same team",
+    "link": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
     "source": "Lobsters",
-    "ts": 1796812680
+    "ts": 1796910345
   },
   {
-    "id": "https://lobste.rs/s/nz3htz",
-    "title": "Goldilocks and Elliptic Curve Cryptography",
-    "link": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+    "id": "https://lobste.rs/s/ezlwzo",
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
     "source": "Lobsters",
-    "ts": 1796810703
+    "ts": 1796909669
   },
   {
-    "id": "https://news.hada.io/topic?id=38666",
-    "title": "암호 해독 관련 이용 정책과 사이버 안전장치 업데이트",
-    "link": "https://news.hada.io/topic?id=38666&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796809026
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38665",
-    "title": "Cloudflare CLI (cf) 1.0 정식 출시",
-    "link": "https://news.hada.io/topic?id=38665&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796808846
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50820041",
-    "title": "We Are All Playable Characters",
-    "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+    "id": "https://news.ycombinator.com/item?id=50837516",
+    "title": "Qwen-SVG",
+    "link": "https://github.com/QwenLM/Qwen-SVG",
     "source": "Hacker News: Front Page",
-    "ts": 1796804708
+    "ts": 1796907021
   },
   {
-    "id": "https://lobste.rs/s/dqqbh4",
-    "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-    "link": "https://www.slcyber.io/research/nemesiis-writeup",
+    "id": "https://news.ycombinator.com/item?id=50837498",
+    "title": "Programming Vehicles in Games",
+    "link": "https://wassimulator.com/blog/programming-vehicles-in-games",
+    "source": "Hacker News: Front Page",
+    "ts": 1796906931
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38739",
+    "title": "RAM 대란에서 살아남기: Linux의 swap, zram, zswap",
+    "link": "https://news.hada.io/topic?id=38739&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796906041
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50837317",
+    "title": "Unpatched Critical Vulnerabilities in Orjson",
+    "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+    "source": "Hacker News: Front Page",
+    "ts": 1796905936
+  },
+  {
+    "id": "https://lobste.rs/s/inzmh7",
+    "title": "Formal verification of Elixir's set-theoretic types",
+    "link": "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types",
     "source": "Lobsters",
-    "ts": 1796804130
+    "ts": 1796904856
   },
   {
-    "id": "https://news.hada.io/topic?id=38660",
-    "title": "Show GN: Household Navigation - 로그인 없이 초대 코드로 함께 쓰는 맞춤형 집안일 루틴 관리 웹",
-    "link": "https://news.hada.io/topic?id=38660&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796798423
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38659",
-    "title": "Anneal - Lean 4로 Rust 프로그램을 형식 검증하는 도구",
-    "link": "https://news.hada.io/topic?id=38659&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796797941
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50819142",
-    "title": "The Intel 8087 chip: logarithm algorithms",
-    "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+    "id": "https://news.ycombinator.com/item?id=50837118",
+    "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+    "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
     "source": "Hacker News: Front Page",
-    "ts": 1796797727
+    "ts": 1796904695
   },
   {
-    "id": "https://news.hada.io/topic?id=38658",
-    "title": "Show GN: 하루치 - Claude Code 세션, 커밋, 브라우저 기록을 모아 일일 보고로 정리하는 로컬 도구",
-    "link": "https://news.hada.io/topic?id=38658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38737",
+    "title": "Cloudflare, 벨기에에서 1.1.1.1 서비스 강제 철수",
+    "link": "https://news.hada.io/topic?id=38737&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796795892
+    "ts": 1796902417
   },
   {
-    "id": "https://news.hada.io/topic?id=38657",
-    "title": "Show GN: hometty - 안드로이드 홈 화면을 터미널로 바꿔주는 런처",
-    "link": "https://news.hada.io/topic?id=38657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38736",
+    "title": "Show GN: Is Anyone There? | 말없이 함께 앉아 있는 온라인 방",
+    "link": "https://news.hada.io/topic?id=38736&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796795413
+    "ts": 1796901547
   },
   {
-    "id": "https://news.hada.io/topic?id=38655",
-    "title": "Australia Post 해킹, 고객 500만 명 데이터에 무단 접근 발생",
-    "link": "https://news.hada.io/topic?id=38655&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796794595
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38654",
-    "title": "Show HN: 파란 Morpho Didius 나비의 가우시안 스플랫",
-    "link": "https://news.hada.io/topic?id=38654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796794415
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50818663",
-    "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-    "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "id": "https://news.ycombinator.com/item?id=50836606",
+    "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+    "link": "https://maccus.fr/en/theta-danish-social-network/",
     "source": "Hacker News: Front Page",
-    "ts": 1796792886
+    "ts": 1796901294
   },
   {
-    "id": "https://news.hada.io/topic?id=38653",
-    "title": "Zig, C, Rust, Go: 어떤 작업에 어떤 언어를 쓸까",
-    "link": "https://news.hada.io/topic?id=38653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38735",
+    "title": "AI 코딩 에이전트를 위한 샌드박스와 권한 정책",
+    "link": "https://news.hada.io/topic?id=38735&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796792535
+    "ts": 1796901234
   },
   {
-    "id": "https://news.hada.io/topic?id=38652",
-    "title": "GameStop, 매입가보다 낮은 가격에 비트코인 포지션 전량 정리",
-    "link": "https://news.hada.io/topic?id=38652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38734",
+    "title": "Show GN: System Pattern Atlas - 시스템 패턴 사전",
+    "link": "https://news.hada.io/topic?id=38734&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796790771
+    "ts": 1796899818
   },
   {
-    "id": "https://news.hada.io/topic?id=38651",
-    "title": "Ask GN: ai 사용하실 때(특히 코딩 특화 모델) 가이드를 어떻게, 얼마나 활용하시는지 궁금합니다.",
-    "link": "https://news.hada.io/topic?id=38651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38733",
+    "title": "Show GN: 컷레이어 - 스티커 칼선을 만들고 .ai로 저장하는 웹 편집기",
+    "link": "https://news.hada.io/topic?id=38733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796789350
+    "ts": 1796898471
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50818260",
-    "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-    "link": "https://daemonless.io/",
+    "id": "https://news.ycombinator.com/item?id=50836021",
+    "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+    "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
     "source": "Hacker News: Front Page",
-    "ts": 1796789102
+    "ts": 1796897433
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50818230",
-    "title": "Building a networking switch ASIC chip",
-    "link": "https://essenceia.github.io/projects/expresso/",
+    "id": "https://news.ycombinator.com/item?id=50835970",
+    "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+    "link": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
     "source": "Hacker News: Front Page",
-    "ts": 1796788794
+    "ts": 1796897047
   },
   {
-    "id": "https://lobste.rs/s/fibogi",
-    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
-    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "id": "https://news.ycombinator.com/item?id=50835942",
+    "title": "Apple tests locking iPhone apps over missed device payments",
+    "link": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+    "source": "Hacker News: Front Page",
+    "ts": 1796896828
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38731",
+    "title": "결국 지능 폭발은 2027년에 일어날 것으로 보임",
+    "link": "https://news.hada.io/topic?id=38731&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796895591
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50835779",
+    "title": "Stolen ebike recovery, the FLIT way",
+    "link": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+    "source": "Hacker News: Front Page",
+    "ts": 1796895458
+  },
+  {
+    "id": "https://lobste.rs/s/qk4vuv",
+    "title": "GPUI Has Its Own Repository",
+    "link": "https://zed.dev/blog/gpui-own-repository",
     "source": "Lobsters",
-    "ts": 1796787576
+    "ts": 1796895005
   },
   {
-    "id": "https://lobste.rs/s/99gsup",
-    "title": "A homebrew 16K Sord M5 cartridge board",
-    "link": "https://www.leadedsolder.com/2026/12/08/sord-m5-romcart-part-two.html",
-    "source": "Lobsters",
-    "ts": 1796787039
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50818064",
-    "title": "Anneal – Formal verification for Rust programs in Lean 4",
-    "link": "https://github.com/google/anneal",
-    "source": "Hacker News: Front Page",
-    "ts": 1796787024
-  },
-  {
-    "id": "https://news.hada.io/topic?id=38649",
-    "title": "한국어권 Vim 사용자 모임 VIMRC 2026 발표자료 공유",
-    "link": "https://news.hada.io/topic?id=38649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38728",
+    "title": "Neovim 0.13: 다중 커서, Remote-SSH, vim.async",
+    "link": "https://news.hada.io/topic?id=38728&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796786496
+    "ts": 1796893391
   },
   {
-    "id": "https://news.hada.io/topic?id=38648",
-    "title": "오래 다니고 싶은 22살 개발자의 네 번째 회사",
-    "link": "https://news.hada.io/topic?id=38648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.ycombinator.com/item?id=50835309",
+    "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+    "link": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+    "source": "Hacker News: Front Page",
+    "ts": 1796891640
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38727",
+    "title": "Android에서 iOS 27을 앱으로 실행하기",
+    "link": "https://news.hada.io/topic?id=38727&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796786183
+    "ts": 1796891510
   },
   {
-    "id": "https://news.hada.io/topic?id=38646",
-    "title": "업스테이지 Solar Mini 4.5 (34B-A3B) AA 종합점수 24.45점, 150B 이하 최상위권",
-    "link": "https://news.hada.io/topic?id=38646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://news.hada.io/topic?id=38726",
+    "title": "Show GN: 흐름 - 사주 계산·풀이 API (만세력, 운 흐름, 궁합 등)",
+    "link": "https://news.hada.io/topic?id=38726&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796784911
+    "ts": 1796890919
   },
   {
-    "id": "https://news.hada.io/topic?id=38645",
-    "title": "OpenAI, AI로 Exchange·SharePoint 공통 취약점의 영향 범위를 분석하고 공동 대응한 사례 공개",
-    "link": "https://news.hada.io/topic?id=38645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "id": "https://lobste.rs/s/i2wu0b",
+    "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly",
+    "link": "https://notatallshaw.dev/specifiers/",
+    "source": "Lobsters",
+    "ts": 1796890495
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38725",
+    "title": "Meta, 5가지 뇌 활동 기록을 한 모델로 분석하는 Universal Brain Model 공개",
+    "link": "https://news.hada.io/topic?id=38725&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
     "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
-    "ts": 1796781767
+    "ts": 1796888291
   },
   {
-    "id": "https://lobste.rs/s/xtgdzi",
-    "title": "Making rustc faster with TPDE",
-    "link": "https://technop.org/blog/tpde/",
+    "id": "https://news.hada.io/topic?id=38724",
+    "title": "오픈 웨이트 AI 모델 공개를 제한할 수 있는 미국 법안 초안 [pdf]",
+    "link": "https://news.hada.io/topic?id=38724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796888111
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38722",
+    "title": "Show GN: 브라우저에서 AI 에이전트를 직접 만들어보는 Agent Canvas를 만들었습니다",
+    "link": "https://news.hada.io/topic?id=38722&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796885761
+  },
+  {
+    "id": "https://news.hada.io/topic?id=38721",
+    "title": ".NET Framework 취약점으로 ASP.NET에서 인증 없이 원격 코드 실행 가능",
+    "link": "https://news.hada.io/topic?id=38721&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796884367
+  },
+  {
+    "id": "https://lobste.rs/s/e3739j",
+    "title": "Why Nobody Made C Memory Safe, Until Now",
+    "link": "https://www.youtube.com/watch?v=_SGloEchcog",
     "source": "Lobsters",
-    "ts": 1796771008
+    "ts": 1796883746
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50814250",
-    "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+    "id": "https://news.ycombinator.com/item?id=50834275",
+    "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+    "link": "https://github.com/apple-aiml-research/ml-simplefold",
     "source": "Hacker News: Front Page",
-    "ts": 1796762377
+    "ts": 1796883601
   },
   {
-    "id": "https://lobste.rs/s/nx1gyj",
-    "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
-    "link": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
-    "source": "Lobsters",
-    "ts": 1796761623
+    "id": "https://news.hada.io/topic?id=38720",
+    "title": "Show GN: Simple Issue Tracker - JIRA 대용, 팀과 AI 에이전트가 함께 쓰는 자체 호스팅 이슈 트래커",
+    "link": "https://news.hada.io/topic?id=38720&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+    "source": "GeekNews - 개발/기술/스타트업 뉴스 서비스",
+    "ts": 1796883408
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50813672",
-    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-    "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "id": "https://news.ycombinator.com/item?id=50833569",
+    "title": "Run iOS 27 as an App on Android",
+    "link": "https://github.com/tiann/iDroid",
     "source": "Hacker News: Front Page",
-    "ts": 1796759850
+    "ts": 1796877550
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50813095",
-    "title": "Vega",
-    "link": "https://www.nianticspatial.com/blog/vega",
+    "id": "https://lobste.rs/s/ojdbod",
+    "title": "This Month in Redox - November 2026",
+    "link": "https://www.redox-os.org/news/this-month-261130/",
+    "source": "Lobsters",
+    "ts": 1796876380
+  },
+  {
+    "id": "https://news.ycombinator.com/item?id=50832741",
+    "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+    "link": "https://github.com/facebookresearch/universal-brain",
     "source": "Hacker News: Front Page",
-    "ts": 1796757550
+    "ts": 1796870375
   },
   {
-    "id": "https://lobste.rs/s/g2hqby",
-    "title": "Inside the Intel 8087 chip: logarithm algorithms",
-    "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-    "source": "Lobsters",
-    "ts": 1796755775
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50812260",
-    "title": "I am curious about the anti-AI motivations",
-    "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "id": "https://news.ycombinator.com/item?id=50831882",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
     "source": "Hacker News: Front Page",
-    "ts": 1796754327
+    "ts": 1796865032
   },
   {
-    "id": "https://lobste.rs/s/3z3qdb",
-    "title": "Zig, C, Rust and Go: Which One for Which Job",
-    "link": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
-    "source": "Lobsters",
-    "ts": 1796753346
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50811208",
-    "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-    "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "id": "https://news.ycombinator.com/item?id=50831582",
+    "title": "Oil Wells Hidden in Plain Sight in L.A",
+    "link": "https://lamag.com/technology/hidden-oil-wells/",
     "source": "Hacker News: Front Page",
-    "ts": 1796750379
+    "ts": 1796862877
   },
   {
-    "id": "https://news.ycombinator.com/item?id=50810966",
-    "title": "Nano Banana 3",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-    "source": "Hacker News: Front Page",
-    "ts": 1796749435
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50810899",
-    "title": "State of AI, 2026",
-    "link": "https://openrouter.ai/state-of-ai/2026",
-    "source": "Hacker News: Front Page",
-    "ts": 1796749216
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50810882",
-    "title": "The EU is sneaking Chat Control through the backdoor",
-    "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-    "source": "Hacker News: Front Page",
-    "ts": 1796749181
-  },
-  {
-    "id": "https://news.ycombinator.com/item?id=50810573",
-    "title": "Life has seven secrets but I can only remember one at a time",
-    "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-    "source": "Hacker News: Front Page",
-    "ts": 1796747772
-  },
-  {
-    "id": "https://lobste.rs/s/kyccuk",
-    "title": "Anneal : Formal verification for Rust programs in Lean 4",
-    "link": "https://anneal.rs/",
+    "id": "https://lobste.rs/s/ficuzz",
+    "title": "Why UUIDs won't protect your secrets",
+    "link": "https://alexsci.com/blog/uuids-and-idor/",
     "source": "Lobsters",
-    "ts": 1796746568
+    "ts": 1796854662
   },
   {
-    "id": "https://lobste.rs/s/cghdnp",
-    "title": "An open letter to web framework authors",
-    "link": "https://open-letter-web-devs.stardustdb.com/",
+    "id": "https://lobste.rs/s/qvajns",
+    "title": "What type of UUID should I use? (2025)",
+    "link": "https://owl.billpg.com/what-type-of-uuid-should-i-use/",
     "source": "Lobsters",
-    "ts": 1796746446
+    "ts": 1796854289
   },
   {
-    "id": "https://lobste.rs/s/1uvn7d",
-    "title": "Formatting code blocks in HTML",
-    "link": "https://ratfactor.com/cards/html-code-blocks",
+    "id": "https://lobste.rs/s/s51rmb",
+    "title": "Lobsters NYC Meetup on the 11th of December",
+    "link": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
     "source": "Lobsters",
-    "ts": 1796745190
+    "ts": 1796849995
   },
   {
-    "id": "https://lobste.rs/s/gkzv9c",
-    "title": "Life in the fastlanes (2024)",
-    "link": "https://spiraldb.com/blog/life-in-the-fastlanes",
+    "id": "https://lobste.rs/s/jp9nh6",
+    "title": "Building a home wifi router",
+    "link": "https://www.youtube.com/watch?v=XJ351LOvpf0",
     "source": "Lobsters",
-    "ts": 1796738971
+    "ts": 1796849464
   },
   {
-    "id": "https://lobste.rs/s/trcolx",
-    "title": "Incident Report: Ingestion Outage",
-    "link": "https://www.honeycomb.io/blog/incident-report-ingestion-outage",
+    "id": "https://lobste.rs/s/caqnj4",
+    "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+    "link": "https://neovim.io/news/release-0.13/",
     "source": "Lobsters",
-    "ts": 1796737999
+    "ts": 1796841376
   },
   {
-    "id": "https://lobste.rs/s/slm5p9",
-    "title": "From Sequential to Parallel Maximum Subarray Sum",
-    "link": "https://liljedue.dk/blog/maximum-subarray-sum/",
+    "id": "https://lobste.rs/s/qvrmpd",
+    "title": "Solving the k8s-1m Problem",
+    "link": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
     "source": "Lobsters",
-    "ts": 1796734539
+    "ts": 1796836745
+  },
+  {
+    "id": "https://lobste.rs/s/pwlb3c",
+    "title": "Managing Ubuntu desktops",
+    "link": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+    "source": "Lobsters",
+    "ts": 1796834428
+  },
+  {
+    "id": "https://lobste.rs/s/rdrc21",
+    "title": "Proofs for free",
+    "link": "https://elm-lang.org/news/proofs-for-free",
+    "source": "Lobsters",
+    "ts": 1796826821
   }
 ]
